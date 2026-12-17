@@ -3,7 +3,7 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00C9FF&center=true&vCenter=true&width=650&lines=Hey+I'm+Debangan+%F0%9F%91%8B;CS+Undergrad;Building+with+AI+Agents+%26+LLMs;Exploring+Deep+Learning+%2B+Transformers;C+%7C+OOP+%7C+DSA+enjoyer;Linux+%2B+Docker+%2B+CI%2FCD;IoT+builder+with+ESP32+%26+Raspberry+Pi" />
 </a>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:1D4ED8,100:06B6D4&text=ARNAB%20SUR&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Full-Stack%20Development&descAlignY=59&descSize=17" width="100%" alt="Debangan Makhal— AI, Data Science and Full-Stack Development" />
 </div>
 <div align="center">
 <!-- Animated Divider -->
